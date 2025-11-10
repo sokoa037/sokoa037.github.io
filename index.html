@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Static Clicker System</title>
+        <link rel="stylesheet" href="global.css">
+        <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <canvas id="lightningCanvas"></canvas>
+    
+    <div id="mainInterface" class="screen active">
+            <h1>⚡STATIC CLICKER SYSTEM⚡</h1>
+            
+            <div id="energyDisplay">
+                <p>Energy: <span id="energyPercent">0</span>%</p>
+            </div>
+            
+            <button id="clickButton" class="glow-button">
+                <span class="button-text">⚡ Stabilize Field ⚡</span>
+            </button>
+            
+            <div id="statsPanel">
+                <p>Static Level: <span id="staticLevel">100</span>%</p>
+                <p>Stability: <span id="stability">0</span>%</p>
+                <p>Total Clicks: <span id="totalClicks">0</span></p>
+            </div>
+            
+            <div id="menuButtons">
+                <button id="upgradesBtn" class="menu-btn">Upgrades</button>
+                <button id="logBtn" class="menu-btn">System Log</button>
+            </div>
+    </div>
+    
+    <div id="upgradesInterface" class="screen">
+            <h2>Upgrades & System Control</h2>
+            
+            <div id="upgradesList">
+                <div class="upgrade-item" data-upgrade="autoCharger">
+                        <h3>Auto recharge</h3>
+                        <p class="upgrade-desc">+1 energy/sec</p>
+                        <button class="upgrade-btn" data-cost="50">Buy: <span class="cost">50</span>⚡</button>
+                        <p class="owned">Owned: <span class="count">0</span></p>
+                </div>
+                
+                <div class="upgrade-item" data-upgrade="noiseFilter">
+                        <h3>Static shield</h3>
+                        <p class="upgrade-desc">Decreases static visuals</p>
+                        <button class="upgrade-btn" data-cost="80">Buy: <span class="cost">80</span>⚡</button>
+                        <p class="owned">Owned: <span class="count">0</span></p>
+                </div>
+                
+                <div class="upgrade-item" data-upgrade="quantumCapacitor">
+                        <h3>Power boost</h3>
+                        <p class="upgrade-desc">+2 per click</p>
+                        <button class="upgrade-btn" data-cost="120">Buy: <span class="cost">120</span>⚡</button>
+                        <p class="owned">Owned: <span class="count">0</span></p>
+            </div>
+            
+            <div class="upgrade-item" data-upgrade="stabilityCore">
+                        <h3>Energy saver</h3>
+                        <p class="upgrade-desc">Keeps energy longer </p>
+                        <button class="upgrade-btn" data-cost="200">Buy: <span class="cost">200</span>⚡</button>
+                        <p class="owned">Owned: <span class="count">0</span></p>
+            </div>
+        </div>
+        
+        <button id="returnFromUpgrades" class="return-btn">← Return</button>
+    </div>
+    
+    <div id="logInterface" class="screen">
+        <h2>System Log</h2>
+        
+        <div id="logContent">
+                <p>⚡ Click to gain energy!</p>
+                <p>⚡ Get to 100%!</p>
+                <p>⚡ Upgrades -- speed!</p>
+        </div>
+        
+        <button id="returnFromLog" class="return-btn">← Return</button>
+    </div>
+    
+    <div id="victoryInterface" class="screen">
+            <h1 class="victory-title">System Stabilized</h1>
+            <p class="victory-text">The field is fully stabilized!</p>
+            <button id="restartBtn" class="glow-button">Restart</button>
+    </div>
+    
+    <div id="particleContainer"></div>
+    
+    <script src="effects.js"></script>
+    <script src="game.js"></script>
+</body>
+</html>
